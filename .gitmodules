@@ -9,4 +9,4 @@
 	url = https://github.com/hsdslab/MaxMinChunking
 [submodule "submodules/graphseg_python"]
 	path = submodules/graphseg_python
-	url = https://github.com/ApriiM/graphseg-python.git
+	url = https://github.com/MichalGawor/graphseg-python.git
